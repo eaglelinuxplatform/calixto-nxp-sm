@@ -1,0 +1,14 @@
+
+/*!
+ * @addtogroup components
+ * @{
+ */
+
+/*!
+@defgroup pca9451 PCA9451 Driver
+@brief Component driver for a PCA9451 PMIC
+@details Component driver for a PCA9451 PMIC.
+*/
+
+/** @} */
+
